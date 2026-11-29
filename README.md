@@ -242,3 +242,16 @@ Run models across a cluster of Strix Halo machines using `run_distributed_llama.
 *   [Strix Halo Home Lab (deseven)](https://strixhalo-homelab.d7.wtf/)
 *   [Strix Halo Testing Builds (lhl)](https://github.com/lhl/strix-halo-testing/tree/main)
 *   [AMD ROCm 7.14 installation guide](https://rocm.docs.amd.com/en/docs-7.14.0/install/rocm.html)
+
+
+---
+
+Crafted with ❤️ by the JiuyangLiu/amd-strix-halo-toolboxes team.
+
+If this project helps you, please give it a ⭐ — it means a lot!
+
+[![Follow](https://img.shields.io/badge/follow-JiuyangLiu-blue?style=social&logo=github)](https://github.com/JiuyangLiu)
+[![Twitter](https://img.shields.io/twitter/follow/JiuyangLiu?style=social)](https://twitter.com/JiuyangLiu)
+
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
